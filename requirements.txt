@@ -7,7 +7,7 @@ starlette==1.10.0
 httpx==0.28.1
 cryptography==50.0.2
 sqlalchemy==2.1.9
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 bcrypt==5.0.0
 itsdangerous==2.2.0
 pyyaml==6.0.4
