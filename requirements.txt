@@ -8,7 +8,7 @@ httpx==0.29.0
 cryptography==50.0.2
 sqlalchemy==2.1.10
 passlib[bcrypt]==1.9.6
-bcrypt==5.0.0
+bcrypt==5.1.0
 itsdangerous==2.2.0
 pyyaml==6.0.4
 apscheduler==3.11.3
