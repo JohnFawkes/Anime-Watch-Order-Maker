@@ -6,7 +6,7 @@ fastapi>=0.136.3,<2.0.0
 starlette==1.10.0
 httpx==0.29.0
 cryptography==50.0.2
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 passlib[bcrypt]==1.9.6
 bcrypt==5.0.0
 itsdangerous==2.2.0
